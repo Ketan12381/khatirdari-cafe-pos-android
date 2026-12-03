@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.khatirdaricafe.pos.app-merged_res-56:/xml_file_paths.xml.flat",
+        "source": "com.khatirdaricafe.pos.app-main-58:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.khatirdaricafe.pos.app-merged_res-56:/drawable_khatirdari_logo.jpg.flat",
+        "source": "com.khatirdaricafe.pos.app-main-58:/drawable/khatirdari_logo.jpg"
+    },
+    {
+        "merged": "com.khatirdaricafe.pos.app-merged_res-56:/drawable_ic_khatirdari_logo.xml.flat",
+        "source": "com.khatirdaricafe.pos.app-main-58:/drawable/ic_khatirdari_logo.xml"
+    }
+]

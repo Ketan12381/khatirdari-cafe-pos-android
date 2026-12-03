@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+color cream_surface
+color dark_ink
+color deep_espresso
+color royal_maroon
+color warm_gold
+color white
+drawable ic_khatirdari_logo
+drawable khatirdari_logo
+style Theme.KhatirdariCafePOS
+xml file_paths

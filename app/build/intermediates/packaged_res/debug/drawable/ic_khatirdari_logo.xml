@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Outer maroon circle -->
+    <path
+        android:fillColor="#5C0A14"
+        android:pathData="M100,100m-100,0a100,100 0,1 1,200 0a100,100 0,1 1,-200 0" />
+    <!-- Gold ring -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M100,100m-88,0a88,88 0,1 1,176 0a88,88 0,1 1,-176 0" />
+    <!-- Inner maroon circle -->
+    <path
+        android:fillColor="#5C0A14"
+        android:pathData="M100,100m-82,0a82,82 0,1 1,164 0a82,82 0,1 1,-164 0" />
+    <!-- Coffee cup body -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M65,85 L135,85 L128,140 Q127,148 120,150 L80,150 Q73,148 72,140 Z" />
+    <!-- Cup handle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeWidth="6"
+        android:strokeColor="#D4AF37"
+        android:pathData="M135,95 Q155,95 155,115 Q155,130 135,130" />
+    <!-- Steam line 1 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="3"
+        android:pathData="M85,80 Q88,65 85,55" />
+    <!-- Steam line 2 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="3"
+        android:pathData="M100,78 Q103,60 100,48" />
+    <!-- Steam line 3 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="3"
+        android:pathData="M115,80 Q118,65 115,55" />
+</vector>
